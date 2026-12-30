@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+
+# Pacotes gerados para a Lambda
+build/
+dist/
+*.zip
+
+# Editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
